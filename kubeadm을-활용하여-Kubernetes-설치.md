@@ -42,7 +42,7 @@ cat /etc/apt/sources.list | grep docker
 <br>
 <br>
 
-## 확인
+#### - 확인
 <pre>
 <code>
 apt-cache policy docker-ce
@@ -87,6 +87,7 @@ curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add
 
 cat <<EOF | sudo tee /etc/apt/sources.list.d/kubernetes.list
 deb https://apt.kubernetes.io/ kubernetes-xenial main
+
 EOF
 
 </code>
